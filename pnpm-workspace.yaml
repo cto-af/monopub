@@ -1,9 +1,9 @@
 minimumReleaseAgeExclude:
-    - '@cto.af/eslint-config@7.0.6'
+  - '@cto.af/eslint-config@7.0.7'
+  - '@cto.af/ncurc@0.0.4'
+  - serialize-javascript@7.1.7
 overrides:
-  'ajv@8.20.0>fasturi': ^3.1.9
-  'micromark-extension-math@3.1.0>katex': 0.19.1
-  'snappy-snaps@1.1.0>serialize-javascript': ^7.0.5
-  'table@6.9.0>fasturi': ^3.1.9
-  glob: ~14.0.6
-  minimatch: ~11.0.9
+  'micromark-extension-math@3.1.0>katex': 0.19.4
+  'snappy-snaps@1.1.0>serialize-javascript': ^7.1.7
+  glob: ~15.0.17
+  minimatch: ~11.0.28
